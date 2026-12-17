@@ -357,6 +357,14 @@ small {
 nav a.button-collapse {
   height: 56px!important;
 }
+
+div.calendly-badge-widget {
+    bottom: 20px;
+    position: fixed;
+    left: 20px;
+    z-index: 9998;
+}
+
 @media (min-width: 1200px) {
 
 }

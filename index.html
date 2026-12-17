@@ -525,6 +525,12 @@
       </p>
     </div>
   </section>
+  <!-- <div class="calendly-badge-widget">
+    <div class="calendly-badge-content" role="button" tabindex="0" style="background: #1e272e; color: rgb(255, 255, 255);">
+      book a call with
+      <span>Abdi Elmi</span>
+    </div>
+  </div> -->
 </main>
     <!-- jQuery-->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
@@ -533,5 +539,13 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.95.3/js/materialize.min.js"></script>
     <script src="scripts/theme-switcher.js"></script>
     <script src="scripts/script.js"></script>
+
+    <!-- calendly js start-->
+     <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+     <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async=""></script>
+     <script type="text/javascript">
+     window.onload = function() 
+     { Calendly.initBadgeWidget({ url: 'https://calendly.com/abdielmi-?hide_gdpr_banner=1', text: 'book a call with me!', color: '#1e272e', textColor: '#ffffff', branding: true }); }</script>
+    <!-- calendly end-->
 </body>
 </html>
