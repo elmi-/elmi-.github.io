@@ -359,10 +359,11 @@ nav a.button-collapse {
 }
 
 div.calendly-badge-widget {
-    bottom: 20px;
+    bottom: 20px!important;
     position: fixed;
     left: 20px;
-    z-index: 600;
+    width: 200px;
+    z-index: 9998;
 }
 
 @media (min-width: 1200px) {
